@@ -7,7 +7,7 @@ type Props = {
 
 export default async function Home({ searchParams }: Props) {
   const params = await searchParams;
-  const name = params.name || "Guest";
+  const name = params.name;
   const deleteParam = params.delete;
   
   if (name) {
